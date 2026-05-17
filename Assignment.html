@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        body{
+            margin: 0;
+            display: grid;
+            height: 200px;
+            justify-content: center;
+            align-items: center;
+            background: rgb(220, 220, 232);
+        }
+        .about{
+            height: 700px;
+            width: 1350px;
+            background: white;
+            padding: 20px;
+            display: flex;
+            color: blanchedalmond;
+            justify-content: center;
+            align-items: center;
+            gap: 100px;
+        }
+        .hero{
+            height: 300px;
+            width: 400px;
+            /* display: flex; 
+            justify-content: center;
+            align-items: center; */
+            background-image: url("headphone.jpg");
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 0 3px rgb(130, 90, 90);
+            gap: 40px;
+        }
+        .content{
+            width: 200px;
+            padding: 0px;
+        }
+        h1{
+            margin: 0px;
+            color: rgb(86, 63, 34);
+            font-size: large;
+            height: 20px;
+            width: 130px;
+            
+        }
+        .role{
+            margin: 2px;
+            font-size: middle;
+            color: skyblue;
+            width: 70px;
+            height: 50px;
+        }
+        /* .img{
+            height: 2oopx;
+            width: 200px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        } */
+         .bio{
+            margin: 2px;
+            width: 300px;
+            color: rgb(62, 49, 30);
+            font-size: middle;
+            font-weight: 500px;
+            line-height: 1.75;
+         }
+         .nav{
+            height: 50px;
+            width: 50px;
+            
+         }
+         .nav img{
+            height: 50px;
+            width: 60px;
+         }
+    </style>
+</head>
+<body>
+    <main class="about">
+        <section class="hero" id="hero">
+            <!-- <img src="image/headphone.jpg"> -->
+        </section>
+        <section class="content" >
+            <h1>About me</h1>
+            <p class="role">
+                VEDANT PATEL - DESIGNER
+            </p>
+            <p class="bio">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Totam in cumque veniam autem quibusdam sit neque delectus, facilis illum distinctio repellat nostrum officiis, magni nulla, hic doloribus amet debitis similique!
+            </p>
+        </section>
+        <div class="nav">
+            <img src="image/facebook.png">
+        </div>
+    </main>
+</body>
+</html>
