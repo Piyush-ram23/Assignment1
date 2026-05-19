@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+
+        }
+        body{
+            height: 100vh;
+            padding: 24px;
+            background: rgb(116, 166, 202);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: rgb(rgb(115, 101, 157), rgb(136, 174, 221), rgb(111, 123, 151));
+        }
+        .about{
+            height: 100%;
+            width: 100%;
+            padding: 20px 30px 40px;
+            background: rgb(rgb(98, 84, 158));
+            /* color: rgb(rgb(115, 101, 157), rgb(136, 174, 221), rgb(111, 123, 151)); */
+            /* background-color: rgb(rgb(101, 125, 154), rgb(67, 122, 144), rgb(77, 77, 97)); */
+            box-shadow: 10px 10px 20px rgb(rgb(66, 141, 170), green, blue);
+
+        }
+
+        h1{
+            margin-bottom: 20px;
+            text-align: center;
+            font-size: medium;
+            line-height: 1.2;
+            font-weight: 800;
+
+        }
+        .message{
+            width: 400px;
+            margin: 0 auto 30px;
+            color: rgb(115, 101, 157);
+            font-size: mediumm;
+            line-height: 1.65;
+            letter-spacing: 0;
+
+        }
+        .stars{
+            border: 0;
+            background: transparent; 
+            color: rgb(123, 146, 76);
+            cursor: pointer;
+            font-size: medium;
+            line-height: 1;
+            text-shadow: 3px 3px 5px rgb(rgb(66, 108, 152));
+
+        }
+        .star:hover{
+            transform: translateY(-2px) scale(1.04);
+        }
+        textarea{
+            width: 100%;
+            height: 400px;
+            resize: vertical;
+            padding: 18px 20px;
+            border: 2px solid rgb(rgb(89, 84, 182));
+            outline: none;
+            font-size: 20px;
+            color: rgb(115, 101, 157);
+            box-shadow: inset 0 0 10px rgb(116, 166, 202);
+
+        }
+        textarea::placeholder{
+            color: rgb(115, 101, 157);
+        }
+        .actions{
+            display: flex;
+            justify-content: center;
+            margin-top: 28px;
+        }
+        .send-button{
+            width: 100px;
+            height: 50px;
+            border: 0;
+            border-radius: 29px;
+            background: rgb(123, 146, 76);
+            color: rgb(115, 101, 157);
+            font-size: 22px;
+            box-shadow: 4px 7px 9px rgb(86, 69, 149);
+            transition: transform 0.18s ease;
+            cursor: pointer
+
+        }
+        .send-button:hover{
+            transform: translateY(-2px) ;
+            background: rgb(123, 146, 76);
+        }
+        .heading{
+            font-family: 30px;
+            box-shadow: inset 0 0 10px rgb(111, 123, 151)
+            /* text-shadow: 3px 3px 5px rgb(rgb(66, 108, 152)); */
+        }
+        @media (max-width: 560px){
+            .about{
+                padding: 28px 22px;
+
+            }
+            h1{
+                font-size: 25px;
+
+            }
+            .message{
+                font-size: 17px;
+                line-height: 1.55;
+
+            }
+            .star{
+                font-size: 42px;
+
+            }
+            .stas{
+                gap: 8px;
+
+            }
+            textarea{
+                min-height: 145px;
+                font-size: 17px;
+            }
+        }
+        /* .container{
+            width: 500px;
+            margin: 0;
+            height: 700px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        } */
+    </style>
+</head>
+<body>
+    <main class="about">
+        <div class="container">
+             <h1 class="heading">Rate Your Experience</h1>
+            <p class="message">We highly value your feedback! Kindly take a moment to rate your experience and provide us with your valuable feedback</p>
+            <div class="stars" aria-label="Rating">
+                <button class="star active" type="button" aria-label="1 star" data-value="1">&#9733;</button>
+                <button class="star active" type="button" aria-label="2 star" data-value="2">&#9733;</button>
+                <button class="star active" type="button" aria-label="3 star" data-value="3">&#9733;</button>
+                <button class="star active" type="button" aria-label="4 star" data-value="4">&#9733;</button>
+                <button class="star " type="button" aria-label="5 star" data-value="1">&#9733;</button>
+            </div>
+            <textarea placeholder="Tell us about your experience..."></textarea>
+            <div class="actions">
+                <button class="send-button" type="button">Send</button>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
